@@ -181,7 +181,7 @@ export const Navbar: React.FC = () => {
           {isDark ? (
             <>
               <span className="animate-sun-emoji" aria-hidden="true">{'\u2600\uFE0F'}</span>
-              <span>Cream</span>
+              <span>Light</span>
             </>
           ) : (
             <>
