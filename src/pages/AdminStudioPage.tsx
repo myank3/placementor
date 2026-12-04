@@ -1,3 +1,4 @@
+import { registerCSharpIntelliSense } from "../utils/csharpIntelliSense";
 import React, { useEffect, useRef, useState } from 'react';
 import Editor, { type OnMount } from '@monaco-editor/react';
 import type * as Monaco from 'monaco-editor';
