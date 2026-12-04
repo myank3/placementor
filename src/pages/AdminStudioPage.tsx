@@ -827,7 +827,7 @@ export const AdminStudioPage: React.FC = () => {
                       else setStarterCode(next);
                       setBatchResults([]);
                     }}
-                    onMount={handleEditorMount}
+                    onMount={(editor, monaco) => { registerCSharpIntelliSense(monaco); (handleEditorMount as any)(editor, monaco); }}
                     options={{
                       fontSize,
                       minimap: { enabled: false },

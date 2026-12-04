@@ -279,7 +279,7 @@ export const VsCompilerPane: React.FC<Props> = ({
           theme={isDark ? 'vs-dark' : 'vs'}
           value={code}
           onChange={(val) => updateCodeValue(val ?? '')}
-          onMount={handleEditorMount}
+          onMount={(editor, monaco) => { registerCSharpIntelliSense(monaco); (handleEditorMount as any)(editor, monaco); }}
           options={{
             fontSize: 14,
             minimap: { enabled: false },

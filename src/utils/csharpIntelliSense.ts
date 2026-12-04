@@ -282,7 +282,7 @@ export function registerCSharpIntelliSense(monaco: Monaco): void {
 
   monaco.languages.registerCompletionItemProvider("csharp", {
     triggerCharacters: ["."],
-    provideCompletionItems(model, position) {
+    provideCompletionItems(model: monacoEditor.editor.ITextModel, position: monacoEditor.Position) {
       const textUntilPosition = model.getValueInRange({
         startLineNumber: position.lineNumber,
         startColumn: 1,
@@ -367,7 +367,7 @@ export function registerCSharpIntelliSense(monaco: Monaco): void {
 
   monaco.languages.registerSignatureHelpProvider("csharp", {
     signatureHelpTriggerCharacters: ["(", ","],
-    provideSignatureHelp(model, position) {
+    provideSignatureHelp(model: monacoEditor.editor.ITextModel, position: monacoEditor.Position) {
       const linePrefix = model.getValueInRange({
         startLineNumber: position.lineNumber,
         startColumn: 1,
