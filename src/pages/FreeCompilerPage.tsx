@@ -2,13 +2,16 @@ import React from 'react';
 import { VsCompilerPane } from '../components/VsCompilerPane';
 
 const PROGRAM_MAIN_STARTER = `using System;
+using System.Collections.Generic;
+using System.Linq;
 using System.Numerics;
 
-public class Program
+public class Solution
 {
-    public static void Main(string[] args)
+    public string Solve(string input)
     {
         Console.WriteLine("Hello world");
+        return "OK";
     }
 }
 `;

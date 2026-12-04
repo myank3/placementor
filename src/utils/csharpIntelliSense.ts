@@ -206,6 +206,12 @@ const CSHARP_TYPES = [
 
 const SNIPPETS = [
   {
+    label: "solve",
+    insertText: "public string Solve(string input)\n{\n\t$0\n\treturn \"\";\n}",
+    detail: "Solution.Solve method snippet",
+    doc: "Creates the Solve(string input) entry method expected by the runner."
+  },
+  {
     label: "cw",
     insertText: "Console.WriteLine(${1:value});",
     detail: "Console.WriteLine snippet",
